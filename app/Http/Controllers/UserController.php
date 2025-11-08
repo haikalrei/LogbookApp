@@ -41,7 +41,7 @@ class UserController extends Controller
             abort(403, 'Access denied. Only Staff and Admin can manage users.');
         }
         
-        $users = User::with('position')->paginate(10);
+        $users = User::with('positions')->paginate(10);
         $positions = Position::all();
         
         $users->getCollection()->makeHidden(['password', 'remember_token']);
