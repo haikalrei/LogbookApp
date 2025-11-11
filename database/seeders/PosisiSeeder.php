@@ -14,7 +14,6 @@ class PosisiSeeder extends Seeder
      */
     public function run()
     {
-        // Pastikan ada user dulu sebelum membuat positions
         $adminUser = \App\Models\User::where('email', 'admin@example.com')->first();
         $budiUser = \App\Models\User::where('email', 'budi.teknisi@example.com')->first();
         
